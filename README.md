@@ -37,28 +37,28 @@ The original manual lists example mixtures SC-1: NH₄OH:H₂O₂:H₂O = 1:1:5 
 
 ## Parameter	Observation / information
 
-Initial wafer surface condition	
+| Parameter | Observation / Information |
+|---|---|
+| Initial wafer surface condition | The silicon wafer surface may contain dust particles, organic residues, metallic impurities and a thin native silicon dioxide (SiO₂) layer. |
+| Contaminant types considered |The major contaminants are organic residues such as oil and grease, particulate dust, metallic ions such as Fe³⁺, Cu²⁺, Na⁺ and K⁺, and native oxide.  |
+| Solvent cleaning stage and purpose | Acetone and Isopropyl Alcohol (IPA) help dissolve and remove oil, grease and organic contaminants. This is mainly a physical dissolution process; no single chemical reaction is involved.|
+| DI-water rinse purpose | Deionized water removes soluble residues, remaining cleaning agents and loose particles from the wafer surface. |
+| SC-1 stage purpose |	SC-1 helps remove organic residues and particles. Hydrogen peroxide oxidizes surface contaminants and silicon. A simplified surface oxidation equation is: Si + 2H₂O₂ → SiO₂ + 2H₂O. |
+| SC-2 stage purpose | SC-2 helps remove metallic and ionic contaminants. Chloride ions help form soluble metal-chloride complexes. Example: Fe³⁺ + 4Cl⁻ ⇌ [FeCl₄]⁻. |
+| Final rinse / drying method studied |Final DI-water rinsing removes residual chemicals and dissolved impurities. Approved drying methods help obtain a clean, dry wafer surface.|
+| Visible surface change after cleaning | The wafer is expected to show a cleaner, more uniform surface with fewer visible particles and stains. |
+| Safety controls identified | Chemical-resistant gloves, safety goggles, lab coat, approved ventilation, proper chemical labelling, waste segregation and emergency procedures are essential. |
 
-Contaminant types considered	
 
-Solvent cleaning stage and purpose	
-
-DI-water rinse purpose	
-
-SC-1 stage purpose	
-
-SC-2 stage purpose	
-
-Final rinse / drying method studied	
-
-Visible surface change after cleaning	
-
-Safety controls identified	
 
 ## Output to be attached
-A process-flow diagram of the studied cleaning sequence, with each stage labelled by its purpose. Add before/after wafer photographs if provided by the instructor.
+<img width="627" height="362" alt="WhatsApp Image 2026-12-10 at 6 57 25 PM" src="https://github.com/user-attachments/assets/9fdd3d76-3f4a-4ba7-b6f4-dc8675e96f84" />
+<img width="387" height="656" alt="image" src="https://github.com/user-attachments/assets/4c09e473-9528-478b-a5bb-de5dc4cc77dd" />
+<img width="567" height="287" alt="image" src="https://github.com/user-attachments/assets/d12ec469-f67c-4fb4-a7f2-456a2c57dfb7" />
 
 ## Result
 The purpose, sequence and safety requirements of wet silicon-wafer cleaning were studied, and the functions of the major cleaning stages were documented.
 
  
+
+
